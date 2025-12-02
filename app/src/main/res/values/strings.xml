@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">東海道ウォーキング</string>
+    <string name="walking_title">ウォーキング中</string>
+    <string name="start">スタート</string>
+    <string name="stop">停止</string>
+    <string name="pause">一時停止</string>
+    <string name="distance">距離</string>
+    <string name="virtual_distance">東海道の距離</string>
+    <string name="duration">経過時間</string>
+    <string name="speed">速度</string>
+    <string name="current_station">現在地</string>
+    <string name="calories">消費カロリー</string>
+</resources>
